@@ -1,0 +1,7 @@
+Mur(0,0) CaseTraversable(0,1) CaseTraversable(0,2) Mur(0,3)
+Mur(1,0) CaseTraversable(1,1) CaseTraversable(1,2) Mur(1,3)
+Mur(2,0) CaseTraversable(2,1) CaseTraversable(2,2) Mur(2,3)
+
+lab[0][0] lab[0][1] ...
+....
+....                lab[2][3]
